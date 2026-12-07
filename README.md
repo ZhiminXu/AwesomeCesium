@@ -74,6 +74,7 @@ Awesome lists about all kinds of cesium related resources.本项目列出了与C
 + [cesium_demos](https://github.com/NichijouCC/cesium_demos). Some demos of Cesium based on React and TypeScript.使用cesium+react+ts编写的cesium使用样例库。
 
 ## 6 Applications 项目应用
++ [earth-3d-explorer](https://github.com/mark-yuken/earth-3d-explorer). Orbit, walk and fly over a 3D globe in the browser: a single HTML file on CesiumJS with open data (Overture buildings, OpenFreeMap, AWS terrain, Sentinel-2), no API keys, works on mobile. 在浏览器里俯瞰、步行、飞行的三维地球：单个 HTML 文件，基于 CesiumJS 与开放数据，无需任何密钥，支持手机。在线 Demo：https://mark-yuken.github.io/earth-3d-explorer/
 + [drone-camera](https://github.com/chenlong2019/drone-camera). A framework-agnostic browser drone control library: one zero-dependency flight core drives both a three.js sandbox and a CesiumJS real-Earth backend, with waypoint mission editing, photo capture, panorama stitching and an MCP server that lets an AI agent fly it. 与框架无关的浏览器无人机控制库——同一套零依赖飞控内核同时驱动 three.js 沙盒与 CesiumJS 真实地球后端，支持航点航线编辑、拍照采集、全景拼接，并提供 MCP 服务让 AI 直接操控飞行。在线 Demo：https://chenlong2019.github.io/drone-camera/
 + [cesium-satellites](https://github.com/KhaledSharif/cesium-satellites). View the orbit of satellites in a Cesium viewer, derived from a two line element list. 在Cesium viewer中显示卫星轨道。
 + [satvis](https://github.com/Flowm/satvis). Satellite orbit visualization and pass prediction. 卫星轨道可视化和轨道预测。
