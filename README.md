@@ -44,6 +44,7 @@ Awesome lists about all kinds of cesium related resources.本项目列出了与C
 + [CesiumVectorTile](https://github.com/MikesWei/CesiumVectorTile). Vector Tile Imagery Provider for Cesium. 实现将geojson、shp等矢量数据动态切片贴地的Cesium驱动。
 + [WCSTerrainProvider](https://github.com/xlhomme/WCSTerrainProvider). WCS Terrain Provider for Cesium. 添加WCS地形的Cesium驱动。
 + [Cesium-GeoserverTerrainProvider](https://github.com/kaktus40/Cesium-GeoserverTerrainProvider). A terrain provider which works with geoserver providing elevation datas in bil, png, gif and jpeg formats. 将Geoserver作为地形驱动的插件。
++ [copc-tileset-provider](https://github.com/kunyoungparkk/COPCTilesetProvider). Streams COPC point clouds into Cesium as a 3D Tiles tileset, with no pre-tiling. 无需预先切片，将 COPC 点云以 3D Tiles 的形式流式加载到 Cesium。
 
 ### 3.2 UI 界面元素
 
